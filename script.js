@@ -12,7 +12,7 @@ let lastUpdateTime = null;
 const SPIN_DURATION = 5000; // 5 seconds in milliseconds
 const UPDATE_INTERVAL = 80; // Update number every 80ms (slower animation)
 const MIN_NUMBER = 1;
-const MAX_NUMBER = 360;
+const MAX_NUMBER = 380;
 
 // Easing function: ease-out cubic for smooth deceleration
 function easeOutCubic(t) {
